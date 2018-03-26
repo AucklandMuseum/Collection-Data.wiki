@@ -16,17 +16,22 @@ The ALA is Australia’s national biodiversity database. Founded on the principl
 
 ## Wikicommons
 [View AM images](https://commons.wikimedia.org/wiki/Category:Images_from_Auckland_Museum)
+
 ## Wikipedia
 [View the AM Glam Project Page](https://en.wikipedia.org/wiki/Wikipedia:GLAM/Auckland_Museum)
 
 ## Community Archive
 [View AM collections](http://thecommunityarchive.org.nz/node/74631)
 
+***
+
 # Upcoming Data partnerships
 
 ## [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/)
 ## [Internet Archive](https://archive.org/)
-## Wikidata
+## [Wikidata] (https://www.wikidata.org/wiki/Q758657)
+
+***
 
 # Historic
 
