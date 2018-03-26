@@ -29,7 +29,7 @@ The ALA is Australia’s national biodiversity database. Founded on the principl
 
 ## [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/)
 ## [Internet Archive](https://archive.org/)
-## [Wikidata] (https://www.wikidata.org/wiki/Q758657)
+## [Wikidata](https://www.wikidata.org/wiki/Q758657)
 
 ***
 
