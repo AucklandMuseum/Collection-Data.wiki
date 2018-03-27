@@ -1,5 +1,6 @@
 You can upload individual items or bulk upload content into Google Arts and Culture.
 ## Bulk Upload 
+ - [Log into Google Cultural Institute](https://www.google.com/culturalinstitute/manage/u/0/items/)
  - Prepare the metadata for import
 	 - You can use a CSV created in Excel or a Google Sheet - _If you use a Google sheet you need to provide shared access, when you come to upload the sheet you will be provided with an email to share the document with._
 	 - Use the [Field Mappings](https://github.com/AucklandMuseum/Collection-Data/wiki/Google-Arts-Data-Upload#field-mappings) below to set up the Vernon/ Presto export.
@@ -11,10 +12,6 @@ You can upload individual items or bulk upload content into Google Arts and Cult
 
 ***
 
-
-
-[Log into Google Cultural Institute](https://www.google.com/culturalinstitute/manage/u/0/items/)
-2.Select `Add New Items`
 
 ## Field Mappings 
 
