@@ -6,11 +6,8 @@ To upload data to GBIF you need to use the Museums [Integrated Publishing Toolki
 3. Go to 'Manage Resources' on the top menu bar.
 4. Select the dataset you wish to edit.
 5. Once in Overview screen select 'Source Data - Choose file'
-	- 
-5. Add a Darwin core occurrence 
-Select source - should be the CSV exported from Vernon.
-The system should Auto fill 22 fields based on the field names.
-You need to add a few static fields
+6. Add a Darwin core occurrence 
+7. The system should Auto fill 22 fields based on the field names. You need to add a few static fields
 	- Basis of record = Preserved Specimen
 	- type = PhysicalObject
 	- Language = en
