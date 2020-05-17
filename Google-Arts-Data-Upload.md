@@ -1,15 +1,19 @@
-You can upload individual items or bulk upload content into Google Arts and Culture.
-## Bulk Upload 
- - [Log into Google Cultural Institute](https://www.google.com/culturalinstitute/manage/u/0/items/)
- - Prepare the metadata for import
-	 - You can use a CSV created in Excel or a Google Sheet - _If you use a Google sheet you need to provide shared access, when you come to upload the sheet you will be provided with an email to share the document with._
-	 - Use the [Field Mappings](https://github.com/AucklandMuseum/Collection-Data/wiki/Google-Arts-Data-Upload#field-mappings) below to set up the Vernon/ Presto export.
- - Use the dropdown to select `Advanced Import`
- - Follow the instructions to upload media
-	 - Do not add folders - just individual files and images.
-	 - The filenames of the images need to match the `filespec` field in the metadata sheet
- - Upload metadata.  
+## Setting up your exported data
+-   Use the [Field Mappings](https://github.com/AucklandMuseum/Collection-Data/wiki/Google-Arts-Data-Upload#field-mappings) below to set up the Vernon/Presto export
 
+## Bulk upload
+-   Log in to [the Google Cultural Institute console](https://www.google.com/culturalinstitute/manage/)
+-   Click **Add New Items** to open the _Advanced Import_ modal
+-   Open [the master spreadsheet](https://docs.google.com/spreadsheets/d/1P-5KSD4nwx_derph3kUX1xQq6QrcNM1d1ZgOZotfk-M/edit#gid=0) from the link provided
+    -   Add however many new rows at the bottom you'll need (one per image file)
+    -   Add your metadata; use [the documentation](https://support.google.com/culturalinstitute/partners/answer/7574684?hl=en) to make sure your field names are correct and your data is in the right place
+-   Return to the console and click **Upload media** on the _Advanced Import_ modal
+-   Do not add folders, just individual JPEGs or TIFFs (max. 100MB each)
+-   The filenames of the images need to match the `filespec` field in the metadata sheet
+-   Save the spreadsheet, return to the console and click **Upload Google Sheet**; this will begin the process of reading each line of the sheet and finding new files to match rows with, thereby adding new items, new subitems, or updating existing items.
+
+## Adding images to an existing single-image item
+To make an item multi-image, you must first delete the item from the GCI Items console. Otherwise the system will say that the first image is already referenced by an existing item. Adding the item again as part of a "sequence" will recreate it.
 ***
 
 
